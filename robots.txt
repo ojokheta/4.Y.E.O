@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: /sitemap.xml
+
+# Disallow sensitive files
+Disallow: /.vscode/
+Disallow: /settings.json

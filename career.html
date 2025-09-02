@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Timeline - Prof. K.O Ojokheta | Academic Journey</title>
+    <meta name="description" content="Explore Professor K.O Ojokheta's distinguished academic career timeline, from Lecturer to Professor and Nigerian Academy of Education member.">
+    <meta name="keywords" content="K.O Ojokheta career, academic timeline, Professor career path, University of Ibadan">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ---------- Quick Stats (theme-consistent) ---------- */
+        .career-stats {
+            max-width: 1000px;
+            margin: 20px auto 30px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            padding: 0 16px;
+        }
+        .career-stat {
+            background: #f7fbf7;
+            border: 1px solid #e2e8e2;
+            border-left: 4px solid #006400;
+            border-radius: 8px;
+            padding: 14px 16px;
+        }
+        .career-stat h4 {
+            margin: 0;
+            font-size: 1.05rem;
+            color: #006400;
+        }
+        .career-stat p {
+            margin: 6px 0 0;
+            color: #333;
+            font-size: 0.95rem;
+        }
+
+        /* ---------- Timeline styles (your base, refined) ---------- */
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: auto;
+            padding: 10px 0 20px;
+        }
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: #006400;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+        }
+        .timeline-item {
+            padding: 20px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+        .timeline-item.left { left: 0; }
+        .timeline-item.right { left: 50%; }
+
+        /* Dot at center line */
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 18px;
+            height: 18px;
+            right: -9px;
+            background-color: #fff;
+            border: 3px solid #FFD700;
+            top: 34px;
+            border-radius: 50%;
+            z-index: 1;
+            box-shadow: 0 0 0 3px #fff; /* crisp separation from line */
+        }
+        .timeline-item.right::after { left: -9px; right: auto; }
+
+        /* Card */
+        .timeline-content {
+            padding: 18px 18px 16px;
+            background-color: #ffffff;
+            position: relative;
+            border-radius: 8px;
+            border: 1px solid #e6e6e6;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .timeline-content:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+        }
+
+        /* Accent edge matches side */
+        .timeline-item.left .timeline-content { border-left: 4px solid #006400; }
+        .timeline-item.right .timeline-content { border-right: 4px solid #006400; }
+
+        /* Headings / meta */
+        .timeline-content h3 {
+            margin: 0 0 6px;
+            color: #006400;
+            font-size: 1.15rem;
+        }
+        .timeline-role {
+            margin: 0 0 6px;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+        .timeline-meta {
+            margin: 0 0 8px;
+            font-size: 0.92rem;
+            color: #4a4a4a;
+        }
+
+        /* Optional small tags */
+        .tags {
+            margin-top: 8px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .tag {
+            font-size: 0.78rem;
+            background: #fdf6d8;
+            color: #5a4a00;
+            border: 1px solid #f5e4a0;
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+
+        /* Mobile */
+        @media screen and (max-width: 768px) {
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+                margin: 8px 0;
+            }
+            .timeline-item.right { left: 0; }
+            .timeline-item::after { left: 60px; right: auto; }
+            .timeline::after { left: 64px; }
+            .timeline-item .timeline-content {
+                border-left: 4px solid #006400;
+                border-right: 1px solid #e6e6e6; /* keep consistent width */
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Professor K.O Ojokheta</h1>
+    <p>Professor of Adult Education | University of Ibadan</p>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+        <div class="dropdown">
+            <button class="dropbtn">Publications ▾</button>
+            <div class="dropdown-content">
+                <a href="publication.html">Overview</a>
+                <a href="full-publications.html">Full Archive</a>
+            </div>
+        </div>
+
+        <a href="teaching.html">Teaching</a>
+
+        <div class="dropdown">
+            <button class="dropbtn">Accomplishments ▾</button>
+            <div class="dropdown-content">
+                <a href="career.html">Career Timeline</a>
+                <a href="award.html">Awards & Honours</a>
+                <a href="membership.html">Memberships & Committees</a>
+                <a href="grant.html">Grants & Speaking</a>
+            </div>
+        </div>
+        
+        <a href="full-cv.html" style="background-color: #FFD700; color: #000; padding: 8px 12px; border-radius: 5px;">Complete CV</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Career Timeline</h2>
+    <p>Below is the chronological record of Professor Ojokheta’s academic appointments, leadership positions, and career milestones, as detailed in his curriculum vitae.</p>
+
+    <!-- Career at a Glance (non-intrusive summary) -->
+    <section class="career-stats">
+        <div class="career-stat">
+            <h4>24+ Years Teaching & Research</h4>
+            <p>Continuous service in Adult Education, Literacy, and Open-Distance Learning.</p>
+        </div>
+        <div class="career-stat">
+            <h4>12 PhD Supervised • 4 Ongoing</h4>
+            <p>Mentorship of doctoral and postgraduate scholars in core specialisations.</p>
+        </div>
+        <div class="career-stat">
+            <h4>Nigerian Academy of Education</h4>
+            <p>Elected MNAE (2022) in recognition of scholarly contributions.</p>
+        </div>
+    </section>
+
+    <div class="timeline">
+        <div class="timeline-item left">
+            <div class="timeline-content">
+                <h3>2022</h3>
+                <p class="timeline-role">Member, Nigerian Academy of Education (MNAE)</p>
+                <p class="timeline-meta">National recognition for contributions to literacy, lifelong learning, and Open-Distance Education.</p>
+                <div class="tags">
+                    <span class="tag">Recognition</span>
+                    <span class="tag">Scholarship</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-item right">
+            <div class="timeline-content">
+                <h3>2020 – 2022</h3>
+                <p class="timeline-role">Head, Department of Adult Education</p>
+                <p class="timeline-meta">University of Ibadan • Academic leadership, postgraduate supervision coordination, and programme development.</p>
+                <div class="tags">
+                    <span class="tag">Leadership</span>
+                    <span class="tag">Administration</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-item left">
+            <div class="timeline-content">
+                <h3>2018 – 2020</h3>
+                <p class="timeline-role">Dean, Faculty of Education</p>
+                <p class="timeline-meta">Federal University Oye-Ekiti • Oversight of faculty programmes, quality assurance, and academic planning.</p>
+                <div class="tags">
+                    <span class="tag">Dean</span>
+                    <span class="tag">Quality Assurance</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-item right">
+            <div class="timeline-content">
+                <h3>2013</h3>
+                <p class="timeline-role">Professor of Adult Education</p>
+                <p class="timeline-meta">University of Ibadan • Specialisation in Literacy, Open-Distance/E-Learning, and Lifelong Learning.</p>
+                <div class="tags">
+                    <span class="tag">Professorial Chair</span>
+                    <span class="tag">Open-Distance Learning</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-item left">
+            <div class="timeline-content">
+                <h3>2005 – 2008</h3>
+                <p class="timeline-role">Sub-Dean, Faculty of Education</p>
+                <p class="timeline-meta">University of Ibadan • Faculty coordination and academic administration.</p>
+                <div class="tags">
+                    <span class="tag">Sub-Dean</span>
+                    <span class="tag">Administration</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-item right">
+            <div class="timeline-content">
+                <h3>2000</h3>
+                <p class="timeline-role">Ph.D. in Adult Education</p>
+                <p class="timeline-meta">University of Ibadan • Doctoral research in adult education and distance learning contexts.</p>
+                <div class="tags">
+                    <span class="tag">Doctorate</span>
+                    <span class="tag">Research</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-item left">
+            <div class="timeline-content">
+                <h3>1998</h3>
+                <p class="timeline-role">Lecturer II, Department of Adult Education</p>
+                <p class="timeline-meta">University of Ibadan • Start of a distinguished academic career.</p>
+                <div class="tags">
+                    <span class="tag">Early Career</span>
+                    <span class="tag">Teaching</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Academic Profiles -->
+    <div class="alternative-contact">
+        <h3>Research and Academic Profiles</h3>
+        <div class="academic-links">
+            <a href="https://scholar.google.com/citations?user=oGQA2JgAAAAJ&hl=en" target="_blank" class="profile-link">
+                📚 Google Scholar - Research Publications
+            </a>
+            <a href="https://orcid.org/0009-0006-5532-4813" target="_blank" class="profile-link">
+                🆔 ORCID - Academic Identity
+            </a>
+            <a href="https://www.researchgate.net/profile/Kester-Ojokheta" target="_blank" class="profile-link">
+                🔬 ResearchGate - Academic Network
+            </a>
+            <a href="https://educ.ui.edu.ng/ojokheta-kester-osaghae" target="_blank" class="profile-link">
+                🌐 University Profile - Official Page
+            </a>
+        </div>
+    </div>
+</main>
+
+<footer style="background-color:#006400;color:white;text-align:center;padding:10px;margin-top:40px;">
+    <p>&copy; 2025 Professor K.O Ojokheta | University of Ibadan</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Prof. K.O Ojokheta - University of Ibadan</title>
+    <meta name="description" content="Contact Professor K.O Ojokheta, Department of Adult Education, University of Ibadan. Email, phone, and office information.">
+    <meta name="keywords" content="Contact K.O Ojokheta, University of Ibadan faculty contact, Adult Education department">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script>
+    function validateForm() {
+        var name = document.forms["contactForm"]["name"].value;
+        var email = document.forms["contactForm"]["email"].value;
+        var message = document.forms["contactForm"]["message"].value;
+        if (name == "" || email == "" || message == "") {
+            alert("All fields must be filled out");
+            return false;
+        }
+        return true;
+    }
+    </script>
+</head>
+<body>
+<a href="#main-content" class="skip-nav">Skip to main content</a>
+<header>
+    <h1>Professor K.O Ojokheta</h1>
+    <p>Professor of Adult Education, University of Ibadan</p>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    
+    <div class="dropdown">
+        <button class="dropbtn">Publications ▾</button>
+        <div class="dropdown-content">
+            <a href="publication.html">Overview</a>
+            <a href="full-publications.html">Full Archive</a>
+        </div>
+    </div>
+
+    <a href="teaching.html">Teaching</a>
+
+    <div class="dropdown">
+        <button class="dropbtn">Accomplishments ▾</button>
+        <div class="dropdown-content">
+            <a href="career.html">Career Timeline</a>
+            <a href="award.html">Awards & Honours</a>
+            <a href="membership.html">Memberships & Committees</a>
+            <a href="grant.html">Grants & Speaking</a>
+        </div>
+    </div>
+    
+    <a href="full-cv.html" style="background-color: #FFD700; color: #000; padding: 8px 12px; border-radius: 5px;">Complete CV</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+</header>
+<main id="main-content">
+    <h2>Contact Professor K.O Ojokheta</h2>
+    
+    <!-- Direct Contact Information -->
+    <div class="contact-info">
+        <h3>Direct Contact Information</h3>
+        <p><strong>📧 Email:</strong> 
+            <a href="mailto:ko.ojokheta@gmail.com">ko.ojokheta@gmail.com</a> | 
+            <a href="mailto:Ko.ojokheta@mail.ui.edu.ng">Ko.ojokheta@mail.ui.edu.ng</a>
+        </p>
+        <p><strong>📞 Phone:</strong> +234(0)7033809512, +234(0)8028953529</p>
+        <p><strong>🏢 Office:</strong> Department of Adult Education, University of Ibadan, Nigeria</p>
+        <p><strong>🏠 Address:</strong> 180, Oluwatedo Street, Sagbe, off Moniya Road, Ibadan</p>
+    </div>
+
+    <!-- Quick Email Options -->
+    <div class="quick-contact">
+        <h3>Quick Contact Options</h3>
+        <div class="email-buttons">
+            <a href="mailto:ko.ojokheta@gmail.com?subject=Academic Inquiry&body=Dear Professor Ojokheta,%0D%0A%0D%0AI hope this email finds you well. I am writing to inquire about...%0D%0A%0D%0ABest regards," 
+               class="email-btn gmail-btn">
+                📧 Email via Gmail
+            </a>
+            <a href="mailto:Ko.ojokheta@mail.ui.edu.ng?subject=Academic Inquiry&body=Dear Professor Ojokheta,%0D%0A%0D%0AI hope this email finds you well. I am writing to inquire about...%0D%0A%0D%0ABest regards," 
+               class="email-btn university-btn">
+                🎓 Email via University
+            </a>
+        </div>
+    </div>
+
+    <!-- Contact Form (Note: Requires Server-Side Processing) -->
+    <div class="contact-form-section">
+        <h3>Contact Form</h3>
+        <p style="background: #444; padding: 10px; border-radius: 5px; color: #FFD700; font-style: italic;">
+            <strong>Note:</strong> This form currently requires server-side setup to send emails. 
+            For immediate contact, please use the direct email links above.
+        </p>
+        
+        <form name="contactForm" onsubmit="return validateForm()" class="contact-form">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="subject">Subject:</label><br>
+            <input type="text" id="subject" name="subject" placeholder="Brief description of your inquiry"><br><br>
+            
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" placeholder="Please provide details about your inquiry..." required></textarea><br><br>
+            
+            <input type="submit" value="Send Message" disabled title="Form requires server-side processing">
+        </form>
+    </div>
+
+    <!-- Alternative Contact Methods -->
+    <div class="alternative-contact">
+        <h3>Research and Academic Profiles</h3>
+        <div class="academic-links">
+            <a href="https://scholar.google.com/citations?user=oGQA2JgAAAAJ&hl=en" target="_blank" class="profile-link">
+                📚 Google Scholar - Research Publications
+            </a>
+            <a href="https://orcid.org/0009-0006-5532-4813" target="_blank" class="profile-link">
+                🆔 ORCID - Academic Identity
+            </a>
+            <a href="https://www.researchgate.net/profile/Kester-Ojokheta" target="_blank" class="profile-link">
+                🔬 ResearchGate - Academic Network
+            </a>
+            <a href="https://educ.ui.edu.ng/ojokheta-kester-osaghae" target="_blank" class="profile-link">
+                🌐 University Profile - Official Page
+            </a>
+        </div>
+    </div>
+
+    <p><a href="./Prof. Ojokheta's Current CV.docx" target="_blank">📄 Download Full CV (DOCX)</a></p>
+</main>
+<footer style="background-color:#006400;color:white;text-align:center;padding:10px;margin-top:40px;">
+    <p>&copy; 2025 Professor K.O Ojokheta | University of Ibadan</p>
+</footer>
+</body>
+</html>
